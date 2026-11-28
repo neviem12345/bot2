@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:18:03.818566",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      500,
+      400
+    ],
+    [
+      915,
+      85
+    ],
+    [
+      915,
+      88
+    ]
+  ],
+  "consecutive_waits": 1,
+  "response": {
+    "screen_type": "ad",
+    "action": "wait",
+    "x_norm": 500,
+    "y_norm": 500,
+    "reason": "ad video playing with no skip button available yet; waiting"
+  }
+}

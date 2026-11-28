@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:18:40.605787",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      810,
+      85
+    ],
+    [
+      915,
+      88
+    ],
+    [
+      915,
+      88
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "wait",
+    "x_norm": 500,
+    "y_norm": 500,
+    "reason": "No skip button available yet, waiting for video countdown"
+  }
+}

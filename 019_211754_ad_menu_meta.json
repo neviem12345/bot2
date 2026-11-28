@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:17:58.763065",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      500,
+      400
+    ],
+    [
+      915,
+      85
+    ],
+    [
+      915,
+      88
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "wait",
+    "x_norm": null,
+    "y_norm": null,
+    "reason": "Advertisement is playing and no skip button is available yet."
+  }
+}

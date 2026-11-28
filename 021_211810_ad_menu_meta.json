@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:18:12.057580",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      915,
+      85
+    ],
+    [
+      915,
+      88
+    ],
+    [
+      918,
+      125
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "tap",
+    "x_norm": 810,
+    "y_norm": 85,
+    "reason": "Tapping the skip button in the top right corner of the advertisement."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:18:26.068332",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      918,
+      125
+    ],
+    [
+      810,
+      85
+    ],
+    [
+      915,
+      88
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "tap",
+    "x_norm": 915,
+    "y_norm": 88,
+    "reason": "Tapping speaker/sound icon or ad close area in top right corner"
+  }
+}

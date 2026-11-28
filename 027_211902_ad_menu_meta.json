@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:19:04.297327",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      909,
+      88
+    ],
+    [
+      915,
+      88
+    ],
+    [
+      915,
+      88
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "tap",
+    "x_norm": 915,
+    "y_norm": 41,
+    "reason": "Tapping the visible X close button located at the top-right corner in image 2."
+  }
+}
