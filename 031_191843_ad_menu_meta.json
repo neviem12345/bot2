@@ -1,0 +1,19 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T19:18:45.392409",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      500,
+      400
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "back",
+    "x_norm": 500,
+    "y_norm": 500,
+    "reason": "Google Play Store overlay is open behind the ad popup, pressing back to return to the ad/game."
+  }
+}

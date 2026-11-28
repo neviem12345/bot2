@@ -1,0 +1,14 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T19:16:58.068141",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "survey",
+    "action": "wait",
+    "x_norm": 500,
+    "y_norm": 500,
+    "reason": "Golden surveys screen showing available surveys, waiting for ad or completion"
+  }
+}

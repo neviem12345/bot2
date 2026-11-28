@@ -1,0 +1,19 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T19:41:18.540314",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      542,
+      557
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "back",
+    "x_norm": 500,
+    "y_norm": 500,
+    "reason": "Google Play overlay is open with Inštalovať, pressing back per rule 3."
+  }
+}

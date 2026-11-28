@@ -1,0 +1,19 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T19:33:33.375651",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      500,
+      400
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "play_store_overlay",
+    "action": "back",
+    "x_norm": null,
+    "y_norm": null,
+    "reason": "Google Play Store overlay is open with 'Inštalovať' button, returning back to the ad."
+  }
+}

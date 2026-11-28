@@ -1,0 +1,19 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T19:17:43.259023",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      500,
+      400
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "back",
+    "x_norm": null,
+    "y_norm": null,
+    "reason": "Google Play overlay sheet is open, requesting back action per instructions."
+  }
+}

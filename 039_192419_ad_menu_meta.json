@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T19:24:23.762035",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      500,
+      400
+    ],
+    [
+      68,
+      68
+    ],
+    [
+      68,
+      68
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "wait",
+    "x_norm": 500,
+    "y_norm": 400,
+    "reason": "Loading ad screen, no close button yet, waiting."
+  }
+}

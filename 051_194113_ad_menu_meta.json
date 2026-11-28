@@ -1,0 +1,19 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T19:41:14.487009",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      542,
+      557
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "google_play_overlay",
+    "action": "back",
+    "x_norm": 500,
+    "y_norm": 500,
+    "reason": "Google Play Store overlay is open, executing back action per rule 3."
+  }
+}
