@@ -1,0 +1,19 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:00:26.117249",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      500,
+      400
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "tap",
+    "x_norm": 200,
+    "y_norm": 930,
+    "reason": "Tapping the close/Zavriet button at the bottom left of the ad overlay."
+  }
+}

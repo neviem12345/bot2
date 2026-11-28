@@ -1,0 +1,19 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T20:51:58.802459",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      915,
+      88
+    ]
+  ],
+  "consecutive_waits": 1,
+  "response": {
+    "screen_type": "ad",
+    "action": "tap",
+    "x_norm": 915,
+    "y_norm": 88,
+    "reason": "Tapping the skip icon located at top right to close the ad."
+  }
+}
