@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:49:43.913994",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      500,
+      400
+    ],
+    [
+      918,
+      125
+    ],
+    [
+      90,
+      78
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "puzzle",
+    "action": "wait",
+    "x_norm": 500,
+    "y_norm": 400,
+    "reason": "Currently on the Blast It! puzzle board with the Goal screen displayed, waiting for puzzle completion or buttons."
+  }
+}

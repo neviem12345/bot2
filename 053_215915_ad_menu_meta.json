@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:59:17.024463",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      918,
+      125
+    ],
+    [
+      204,
+      78
+    ],
+    [
+      927,
+      128
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "wake_tap",
+    "x_norm": 500,
+    "y_norm": 420,
+    "reason": "No skip button visible yet, performing wake tap to reveal interactive elements."
+  }
+}

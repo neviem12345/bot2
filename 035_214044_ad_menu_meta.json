@@ -1,0 +1,19 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:40:46.301689",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      915,
+      58
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "tap",
+    "x_norm": 847,
+    "y_norm": 68,
+    "reason": "Tapping the close button of the advertisement in the top right corner."
+  }
+}

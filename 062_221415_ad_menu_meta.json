@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T22:14:17.266123",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      90,
+      78
+    ],
+    [
+      931,
+      133
+    ],
+    [
+      90,
+      78
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "wait",
+    "x_norm": null,
+    "y_norm": null,
+    "reason": "Score Goal transition screen active, waiting for the green continue or retry button to appear."
+  }
+}

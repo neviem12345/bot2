@@ -1,0 +1,19 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T22:04:31.010774",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      83,
+      62
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "puzzle",
+    "action": "wait",
+    "x_norm": null,
+    "y_norm": null,
+    "reason": "The game is currently on the puzzle screen with no available moves or active ads. Waiting for the state to change."
+  }
+}

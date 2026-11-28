@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:41:00.288204",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      915,
+      58
+    ],
+    [
+      847,
+      68
+    ],
+    [
+      74,
+      63
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "puzzle",
+    "action": "wait",
+    "x_norm": null,
+    "y_norm": null,
+    "reason": "Currently on the puzzle screen with a Goal overlay, waiting for the level to finish or a continue/retry button to appear."
+  }
+}

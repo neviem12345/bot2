@@ -1,0 +1,23 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:49:27.787311",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      93,
+      78
+    ],
+    [
+      500,
+      400
+    ]
+  ],
+  "consecutive_waits": 1,
+  "response": {
+    "screen_type": "ad",
+    "action": "wait",
+    "x_norm": 0,
+    "y_norm": 0,
+    "reason": "Ad is playing with no skip button yet and consecutive waits is below threshold."
+  }
+}

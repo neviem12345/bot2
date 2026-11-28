@@ -1,0 +1,27 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T21:59:09.903585",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [
+    [
+      500,
+      400
+    ],
+    [
+      918,
+      125
+    ],
+    [
+      204,
+      78
+    ]
+  ],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "tap",
+    "x_norm": 927,
+    "y_norm": 128,
+    "reason": "Tapping the close arrow icon in the top right corner of the ad banner to dismiss it."
+  }
+}

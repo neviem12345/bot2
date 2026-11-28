@@ -1,0 +1,14 @@
+{
+  "type": "ad_menu",
+  "timestamp": "2026-11-28T22:13:57.762002",
+  "model": "gemini-3.8-flash",
+  "recent_norm": [],
+  "consecutive_waits": 0,
+  "response": {
+    "screen_type": "ad",
+    "action": "tap",
+    "x_norm": 90,
+    "y_norm": 78,
+    "reason": "Tapping the skip to playable button in the top left corner"
+  }
+}
